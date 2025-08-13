@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="App.css">
+    <title>SearchApp</title>
+</head>
+
+<body>
+    <header>
+        <h1>Image Search App</h1>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search Images....">
+            <button id="searchBtn" onclick="searchImages()">Search</button>
+        </div>
+    </header>
+
+    <div class="images" id="image-container">
+        <a href="">
+            <img src="nature1.jpeg" alt="">
+        </a>
+
+        <a href="">
+            <img src="nature2.jpeg" alt="">
+        </a>
+
+        <a href="">
+            <img src="nature3.jpeg" alt="">
+        </a>
+
+        <a href="">
+            <img src="nature4.jpeg" alt="">
+        </a>
+
+        <a href="">
+            <img src="nature5.jpeg" alt="">
+        </a>
+    </div>
+
+    <p class="error-msg" id="error"></p>
+
+    <div class="load-more" id="loadMoreContainer">
+        <button onclick="loadMoreImages()">Load More</button>
+    </div>
+
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
